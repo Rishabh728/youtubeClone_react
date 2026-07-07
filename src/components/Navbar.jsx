@@ -2,13 +2,18 @@ import React from 'react'
 import Style from '../css/Nav.module.css'
 import { Bell, Menu, Plus, Search } from 'lucide-react'
 
-const Navbar = () => {
+const Navbar = ({setToggle, toggle}) => {
+
+  console.log(setToggle)
+
+
+
   return (
     <nav className={Style.navbar}>
       
       <section className={Style.section}>
         <div style={{display:"flex", width:"12vw",justifyContent:"space-around"}}>
-          <Menu size={30} style={{color:"white", fontWeight:"700"}}/>
+          <Menu size={30} style={{color:"white", fontWeight:"700"}} onClick={()=>setToggle(!toggle)}/>
           <div
   style={{
     width: "65%",
